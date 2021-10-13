@@ -17,14 +17,25 @@ Public repository containing files, screenshots and other materials that are ref
 | File name | Description |
 | --- | --- |
 | [COmanage-Logo-LG-onWhite.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/COmanage-Logo-LG-onWhite.png?raw=true) | COmanage Logo with transparent background |
-| | Watch Icon |
-| | Read Icon |
-| | Do Icon |
-| | Read Icon |
 
 ## Original Class
 
 [COmanage Managing Identities & Collaborations](https://internet2.instructure.com/courses/77) - _Blueprint link_
+
+### Files
+
+[URL PATTERN.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/FILE?raw=true)
+
+| File name | Description |
+| --- | --- |
+| [201.1InstallationPrep.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/201.1InstallationPrep.pdf?raw=true) | |
+| [201.1InstallationPrep(2020Nov).pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/201.1InstallationPrep(2020Nov).pdf?raw=true) | |
+| [201.1InstallationPrep(old).pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/201.1InstallationPrep(old).pdf?raw=true) | |
+| [BaseCamp-Identity-Registry-201-COmanage-Match.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/BaseCamp-Identity-Registry-201-COmanage-Match.pdf?raw=true) | |
+| [CO320-01_COPlanningWorksheet.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/CO320-01_COPlanningWorksheet.pdf?raw=true) | |
+| [CO320-02_COUPlanningWorksheet.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/CO320-02_COUPlanningWorksheet.pdf?raw=true) | |
+| [CO320-02_COUPlanningWorksheet-1.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/CO320-02_COUPlanningWorksheet-1.pdf?raw=true) | |
+| [COmanage-Workshop_ TestUsers.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/COmanage-Workshop_TestUsers.pdf?raw=true) | |
 
 ### Home page
 
