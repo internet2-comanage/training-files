@@ -54,3 +54,43 @@ Public repository containing files, screenshots and other materials that are ref
 | [ModelingOrgs.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingOrgs.png?raw=true) |  |
 | [ModelingPeople.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPeople.png?raw=true) |  |
 | [ModelingPersonOrgRelationships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPersonOrgRelationships.png?raw=true)  |
+
+### Module 310. Modeling People in COmanage
+
+[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/FILE?raw=true)
+
+| File name | Description |
+| --- | --- |
+| [co310-01_personCanvas.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310-01_personCanvas.png?raw=true)
+| [co310-01_personStatus.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310-01_personStatus.png?raw=true)
+| [co310-02_orgIdentity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310-02_orgIdentity.png?raw=true)
+| [CO310-05_OpenOrgIdentity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/CO310-05_OpenOrgIdentity.png?raw=true)
+| [CO310-05_ViewMyProfile.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/CO310-05_ViewMyProfile.png?raw=true)
+| [co310.5_modeling_people.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310.5_modeling_people.png?raw=true)
+
+### Module 320. Modeling Organizations in COmanage
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/FILE?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [CO320-01_AcceptInvite.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_AcceptInvite.png?raw=true) | |
+| [CO320-01_AddEmail.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_AddEmail.png?raw=true) | |
+| [CO320-01_AddIdentifier.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_AddIdentifier.png?raw=true) | |
+| [CO320-01_AddRole.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_AddRole.png?raw=true) | |
+| [CO320-01_COMgmtList_2019-09-06.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COMgmtList_2019-09-06.png?raw=true) | |
+| [CO320-01_COMgmtOverviewList_2019-09-06.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COMgmtOverviewList_2019-09-06.png?raw=true) | |
+| [CO320-01_COMgmtOverviewList_2020-10-30.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COMgmtOverviewList_2020-10-30.png?raw=true) | |
+| [CO320-01_COPlanningData.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COPlanningData.png?raw=true) | |
+| [CO320-01_COPlanningFeatures.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COPlanningFeatures.png?raw=true) | |
+| [CO320-01_COPlanningMetadata.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COPlanningMetadata.png?raw=true) | |
+| [CO320-01_COPlanningTimeframes.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COPlanningTimeframes.png?raw=true) | |
+| [CO320-01_COPlanningUse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COPlanningUse.png?raw=true) | |
+| [CO320-01_COSettings_2019-09-06.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_COSettings_2019-09-06.png?raw=true) | |
+| [CO320-01_CreateNewOrgIdentity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_CreateNewOrgIdentity.png?raw=true) | |
+| [CO320-01_Mailinator.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_Mailinator.png?raw=true) | |
+| [CO320-01_ManageGroupMemberships-1.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_ManageGroupMemberships-1.png?raw=true) | |
+| [CO320-01_ManageGroupMemberships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_ManageGroupMemberships.png?raw=true) | |
+| [CO320-01_MyPopulation.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_MyPopulation.png?raw=true) | |
+| [CO320-01_NavToOrgIdentitiesList-1.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_NavToOrgIdentitiesList-1.png?raw=true) | |
+| [CO320-01_NavToOrgIdentitiesList.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/CO320-01_NavToOrgIdentitiesList.png?raw=true) | |
