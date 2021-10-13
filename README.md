@@ -3,7 +3,7 @@ Public repository containing files, screenshots and other materials that are ref
 
 
 # Top Level
-[URL PATTERN]](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
+[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
 
 
 | File name | Description |
@@ -12,11 +12,15 @@ Public repository containing files, screenshots and other materials that are ref
 
 # REGISTRY
 
-[URL PATTERN]](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/FILE?raw=true)
+[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/FILE?raw=true)
 
 | File name | Description |
 | --- | --- |
 | [COmanage-Logo-LG-onWhite.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/COmanage-Logo-LG-onWhite.png?raw=true) | COmanage Logo with transparent background |
+| | Watch Icon |
+| | Read Icon |
+| | Do Icon |
+| | Read Icon |
 
 ## Original Class
 
@@ -24,7 +28,7 @@ Public repository containing files, screenshots and other materials that are ref
 
 ### Home page
 
-[URL PATTERN]](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
+[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
 
 
 | File name | Description |
@@ -40,3 +44,13 @@ Public repository containing files, screenshots and other materials that are ref
 | [instructor-laura.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/instructor-laura.png?raw=true) |  |
 | [instructor-scott.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/instructor-scott.png?raw=true) |  |
 | [instructor-shayna.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/instructor-shayna.png?raw=true) |  |
+
+### Module 101. Getting to Know COmanage
+
+[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/FILE?raw=true)
+
+| File name | Description |
+| --- | --- |
+| [ModelingOrgs.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingOrgs.png?raw=true) |  |
+| [ModelingPeople.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPeople.png?raw=true) |  |
+| [ModelingPersonOrgRelationships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPersonOrgRelationships.png?raw=true)  |
