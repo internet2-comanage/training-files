@@ -68,6 +68,17 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [ModelingPeople.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPeople.png?raw=true) |  |
 | [ModelingPersonOrgRelationships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPersonOrgRelationships.png?raw=true)  |
 
+### Module 201. Installing COmanage Using Docker Images
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/FILE?raw=true)
+
+| File name | Description |
+| --- | --- |
+| [co201-04_firstSignin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-04_firstSignin.png?raw=true) | |
+| [co201-04_informationRelease.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-04_informationRelease.png?raw=true) | |
+| [co201-04_success.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-04_success.png?raw=true) | |
+
+
 ### Module 310. Modeling People in COmanage
 
 [URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/FILE?raw=true)
@@ -115,6 +126,11 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | File name | Description |
 | --- | --- |
 | [CO330-01_IdentifierForLogin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/CO330-01_IdentifierForLogin.png?raw=true) | |
+
+
+
+
+
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
