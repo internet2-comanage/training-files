@@ -136,12 +136,23 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 | File name | Description |
 | --- | --- |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+| [SearchForRecord.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/SearchForRecord.png?raw=true) | |
+| [SearchRegistrarFromFileForBrian.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/SearchRegistrarFromFileForBrian.png?raw=true) | |
+| [co315.3_create_org_identity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/co315.3_create_org_identity.png?raw=true) | |
+| [ViewBrianWolfordOrgIdentity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/ViewBrianWolfordOrgIdentity.png?raw=true) | |
+| [RerunPipeline.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/RerunPipeline.png?raw=true) | |
+| [COPeopleSection.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/COPeopleSection.png?raw=true) | |
+| [SearchForRecord-HR.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/SearchForRecord-HR.png?raw=true) | |
+| [SearchHRFromFileForFred.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/SearchHRFromFileForFred.png?raw=true) | |
+| [ViewFredBairOrgIdentity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/ViewFredBairOrgIdentity.png?raw=true) | |
+| [RerunPipelineHR.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/RerunPipelineHR.png?raw=true) | |
+| [COPeopleSectionHR.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/COPeopleSectionHR.png?raw=true) | |
+| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
+| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
+| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
+| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
+| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
+
 
 | [co310.5_modeling_people.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310.5_modeling_people.png?raw=true) | Image stored in another module (310) |
 
