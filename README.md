@@ -147,12 +147,35 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [ViewFredBairOrgIdentity.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/ViewFredBairOrgIdentity.png?raw=true) | |
 | [RerunPipelineHR.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/RerunPipelineHR.png?raw=true) | |
 | [COPeopleSectionHR.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/COPeopleSectionHR.png?raw=true) | |
-| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
-| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
-| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
-| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
-| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE.png?raw=true) | |
-
-
+| [SAMLUpdateIdentifier.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/SAMLUpdateIdentifier.png?raw=true) | |
+| [co340-04_SAMLAssertionLogin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/co340-04_SAMLAssertionLogin.png?raw=true) | |
+| [Source-SAMLAssertion.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/Source-SAMLAssertion.png?raw=true) | |
 | [co310.5_modeling_people.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310.5_modeling_people.png?raw=true) | Image stored in another module (310) |
+
+### 02 - Organizations
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/FILE?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [ResearchCreateCO.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations.png/ResearchCreateCO?raw=true) | |
+
+
+### 04 - IDs & Authenticators
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/FILE.png?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [AddManageSSHKey.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/AddManageSSHKey.png?raw=true) | |
+| [AddRoleCarlaBranch.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/AddRoleCarlaBranch.png?raw=true) | |
+| [CarlasProfile.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CarlasProfile.png?raw=true) | |
+| [CO330-01_SelectExtendedType.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_SelectExtendedType.png?raw=true) | |
+| [CO330-01_FilterIdentifierTypes.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_FilterIdentifierTypes.png?raw=true) | |
+| [CO330-01_AddExtendedType.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_AddExtendedType.png?raw=true) | |
+| [CO330-01_IdentifierAssignNav.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_IdentifierAssignNav.png?raw=true) | |
+| [CO330-01_AutogenerateIdentifiers.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_AutogenerateIdentifiers.png?raw=true) | |
+
+
+
 
