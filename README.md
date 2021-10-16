@@ -128,12 +128,20 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [CO330-01_IdentifierForLogin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/CO330-01_IdentifierForLogin.png?raw=true) | |
 
 
+## WORKBOOK
 
+### 01 - People
 
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
 
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
+| File name | Description |
+| --- | --- |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+
+| [co310.5_modeling_people.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310.5_modeling_people.png?raw=true) | Image stored in another module (310) |
+
