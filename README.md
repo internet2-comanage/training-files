@@ -130,6 +130,18 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ## WORKBOOK
 
+### 00 - Getting Started
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/FILE.png?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [00-COList_2021-10-18.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/01-COList_2021-10-18.png?raw=true) | |
+| [00-first-co.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/01-first-co.png?raw=true) | |
+| [00-platform.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/01-platform.png?raw=true) | |
+| [00-add-CO.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/00-add-CO.png?raw=true) | |
+
+
 ### 01 - People
 
 [URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
