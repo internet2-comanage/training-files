@@ -205,10 +205,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [SpouseAttributesAfter.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/SpouseAttributesAfter.png?raw=true) | |
 | [InviteSpousePetition.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/InviteSpousePetition.png?raw=true) | |
 | [StartInviteSpouse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/StartInviteSpouse.png?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
+| [CollabortorAttributesAfter.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/CollabortorAttributesAfter.png?raw=true) | |
+
 
 
 ### 08 - jobs
@@ -224,3 +222,17 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [co315.5_job_results.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/co315.5_job_results.png?raw=true) | |
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/FILE.png?raw=true) | |
 
+
+### 09 - email templates
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [Email-InviteSpouse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteSpouse.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
