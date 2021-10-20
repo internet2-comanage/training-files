@@ -188,6 +188,39 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [CO330-01_IdentifierAssignNav.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_IdentifierAssignNav.png?raw=true) | |
 | [CO330-01_AutogenerateIdentifiers.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_AutogenerateIdentifiers.png?raw=true) | |
 
+### 05 - enrollments
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [co340-04_copyInvite.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co340-04_copyInvite.png?raw=true) | |
+| [co340-04_editEnrollAttributes.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co340-04_editEnrollAttributes.png?raw=true) | |
+| [co340-04_enrollAttriuteBefore.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co340-04_enrollAttriuteBefore.png?raw=true) | |
+| [co340-04_enrollAttriuteAfter.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co340-04_enrollAttriuteAfter.png?raw=true) | |
+| [co340-04_startFlow.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co340-04_startFlow.png?raw=true) | |
+| [co240-04_viewPetition.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co240-04_viewPetition.png?raw=true) | |
+| [co340-04_enrollmentFinalization.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/co340-04_enrollmentFinalization.png?raw=true) | |
+| [SpouseEnrollmentAttributes.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/SpouseEnrollmentAttributes.png?raw=true) | |
+| [SpouseAttributesAfter.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/SpouseAttributesAfter.png?raw=true) | |
+| [InviteSpousePetition.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/InviteSpousePetition.png?raw=true) | |
+| [StartInviteSpouse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/StartInviteSpouse.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
 
 
+### 08 - jobs
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/FILE.png?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [NoOneInLDAP.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/NoOneInLDAP.png?raw=true) | |
+| [MaryInLDAP.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/MaryInLDAP.png?raw=true) | |
+| [RunProvisionerJob.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/RunProvisionerJob.png?raw=true) | |
+| [LDAPSearchOneUser.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/LDAPSearchOneUser.png?raw=true) | |
+| [co315.5_job_results.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/co315.5_job_results.png?raw=true) | |
+| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/FILE.png?raw=true) | |
 
