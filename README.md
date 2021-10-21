@@ -206,8 +206,20 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [InviteSpousePetition.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/InviteSpousePetition.png?raw=true) | |
 | [StartInviteSpouse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/StartInviteSpouse.png?raw=true) | |
 | [CollabortorAttributesAfter.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/CollabortorAttributesAfter.png?raw=true) | |
+| [SpouseConfirmation.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/SpouseConfirmation.png?raw=true) | |
+| [ApproveOrDeny.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/ApproveOrDeny.png?raw=true) | |
+ApproveOrDeny
 
+### 08 - jobs
 
+| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/FILE.png?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [NoOneInLDAP.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/NoOneInLDAP.png?raw=true) | |
+| [MaryInLDAP.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/MaryInLDAP.png?raw=true) | |
+| [RunProvisionerJob.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/RunProvisionerJob.png?raw=true) | |
+| [LDAPSearchOneUser.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/LDAPSearchOneUser.png?raw=true) | |
 
 ### 08 - jobs
 
@@ -230,7 +242,7 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | File name | Description |
 | --- | --- |
 | [Email-InviteSpouse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteSpouse.png?raw=true) | |
-| [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+| [Email-InviteCollaborator.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteCollaborator.png?raw=true) | |
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
 | [.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
