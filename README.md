@@ -74,7 +74,7 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 | File name | Description |
 | --- | --- |
-| [co201-02_yourTestUsers.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-02_yourTestUsers?raw=true)
+| [co201-02_yourTestUsers.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-02_yourTestUsers.png?raw=true)
 | [co201-04_firstSignin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-04_firstSignin.png?raw=true) | |
 | [co201-04_informationRelease.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-04_informationRelease.png?raw=true) | |
 | [co201-04_success.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/co201-04_success.png?raw=true) | |
