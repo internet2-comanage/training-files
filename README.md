@@ -163,9 +163,9 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [SAMLUpdateIdentifier.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/SAMLUpdateIdentifier.png?raw=true) | |
 | [co340-04_SAMLAssertionLogin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/co340-04_SAMLAssertionLogin.png?raw=true) | |
 | [Source-SAMLAssertion.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/Source-SAMLAssertion.png?raw=true) | |
+| [editRegistrarFromFile.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/editRegistrarFromFile.png?raw=true) | Used in SOURCE: Registrar (from a file) |
+| [selectRegistrarPipeline.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/selectRegistrarPipeline.png?raw=true) | Used in SOURCE: Registrar (from a file) |
 | [co310.5_modeling_people.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/co310.5_modeling_people.png?raw=true) | Image stored in another module (310) |
-| [editRegistrarFromFile.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/editRegistrarFromFile.png?raw=true) | Used in SOURCE: Registrar (from a file) |
-| [selectRegistrarPipeline.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/selectRegistrarPipeline.png?raw=true) | Used in SOURCE: Registrar (from a file) |
 
 ### 02 - Organizations
 
