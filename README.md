@@ -128,6 +128,14 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | --- | --- |
 | [CO330-01_IdentifierForLogin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/CO330-01_IdentifierForLogin.png?raw=true) | |
 
+### Module 340. Enrollment Workflows
+
+[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/340-enrollment/FILE?raw=true) | |
+
+| File name | Description |
+| --- | --- |
+| [CO330-01_IdentifierForLogin.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/CO330-01_IdentifierForLogin.png?raw=true) | |
+
 
 ## WORKBOOK
 
@@ -174,9 +182,12 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | File name | Description |
 | --- | --- |
 | [ResearchCreateCO.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/ResearchCreateCO?raw=true) | |
-| [groupListOnPersonCanvas.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true) | Used in CO TYPE: The Research Project |
+| [groupListOnPersonCanvas.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true" alt="Screenshot - List of Groups on Brian Wolford's CO Person Record." /> |
 | [clearFiltersOnBriansGroups.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/clearFiltersOnBriansGroups.png?raw=true) | Used in CO TYPE: The Research Project |
 | [adjustGroupFilters.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/adjustGroupFilters.png?raw=true) | Used in CO TYPE: The Research Project |
+| [addGroupMemberships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/addGroupMemberships.png?raw=true) | Used in CO TYPE: The Research Project |
+| [brianTypeAhead.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/brianTypeAhead.png?raw=true) | Used in CO TYPE: The Research Project |
+| [PIsAsSponsors.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/PIsAsSponsors.png?raw=true) | Used in CO TYPE: The Research Project |
 
 
 ### 04 - IDs & Authenticators
@@ -193,6 +204,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [CO330-01_AddExtendedType.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_AddExtendedType.png?raw=true) | |
 | [CO330-01_IdentifierAssignNav.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_IdentifierAssignNav.png?raw=true) | |
 | [CO330-01_AutogenerateIdentifiers.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_AutogenerateIdentifiers.png?raw=true) | |
+| [CO330-01_confirmIdentifiers.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/CO330-01_confirmIdentifiers.png?raw=true) | |
+| [Authenticators.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/Authenticators.png?raw=true) | |
 
 ### 05 - enrollments
 
