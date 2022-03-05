@@ -173,7 +173,10 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 | File name | Description |
 | --- | --- |
-| [ResearchCreateCO.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations.png/ResearchCreateCO?raw=true) | |
+| [ResearchCreateCO.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/ResearchCreateCO?raw=true) | |
+| [groupListOnPersonCanvas.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true) | Used in CO TYPE: The Research Project |
+| [clearFiltersOnBriansGroups.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/clearFiltersOnBriansGroups.png?raw=true) | Used in CO TYPE: The Research Project |
+| [adjustGroupFilters.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/adjustGroupFilters.png?raw=true) | Used in CO TYPE: The Research Project |
 
 
 ### 04 - IDs & Authenticators
