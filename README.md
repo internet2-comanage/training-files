@@ -3,7 +3,8 @@ Public repository containing files, screenshots and other materials that are ref
 
 
 # Top Level
-[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
+URL PATTERN: 
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true
 
 
 | File name | Description |
@@ -183,11 +184,11 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | --- | --- |
 | [ResearchCreateCO.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/ResearchCreateCO?raw=true) | |
 | [groupListOnPersonCanvas.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true" alt="Screenshot - List of Groups on Brian Wolford's CO Person Record." /> |
-| [clearFiltersOnBriansGroups.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/clearFiltersOnBriansGroups.png?raw=true) | Used in CO TYPE: The Research Project |
-| [adjustGroupFilters.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/adjustGroupFilters.png?raw=true) | Used in CO TYPE: The Research Project |
-| [addGroupMemberships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/addGroupMemberships.png?raw=true) | Used in CO TYPE: The Research Project |
-| [brianTypeAhead.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/brianTypeAhead.png?raw=true) | Used in CO TYPE: The Research Project |
-| [PIsAsSponsors.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/PIsAsSponsors.png?raw=true) | Used in CO TYPE: The Research Project |
+| [clearFiltersOnBriansGroups.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/clearFiltersOnBriansGroups.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/clearFiltersOnBriansGroups.png?raw=true" alt="Screenshot - Click CLEAR FILTERS." /> |
+| [adjustGroupFilters.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/adjustGroupFilters.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/adjustGroupFilters.png?raw=true" alt="Screenshot - Adjust filters." /> |
+| [addGroupMemberships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/addGroupMemberships.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/addGroupMemberships.png?raw=true" alt="Screenshot - Add Brian Wolford. A confirmation message is displayed. You can make additional changes to add or remove permissions in the list that appears." /> |
+| [brianTypeAhead.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/brianTypeAhead.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/brianTypeAhead.png?raw=true" alt="Screenshot - people picker typeahead" /> |
+| [PIsAsSponsors.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/PIsAsSponsors.png?raw=true) | Used in CO TYPE: The Research Project <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/PIsAsSponsors.png?raw=true" alt="Screenshot - Select the Principal Investigators (PIs) group as the one that includes people who can sponsor others to be members of COs/COUs" /> |
 
 
 ### 04 - IDs & Authenticators
