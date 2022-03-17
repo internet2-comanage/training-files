@@ -13,7 +13,8 @@ URL PATTERN:
 
 # REGISTRY
 
-[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/FILE?raw=true)
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/FILE?raw=true)
 
 | File name | Description |
 | --- | --- |
@@ -25,7 +26,8 @@ URL PATTERN:
 
 ### Files
 
-[URL PATTERN.pdf](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/FILE?raw=true)
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/files/FILE?raw=true)
 
 _NOTE: the files display better if they are embedded within Canvas - they will need to be checked carefully_
 
@@ -42,7 +44,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Home page
 
-[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/FILE?raw=true)
 
 
 | File name | Description |
@@ -61,7 +64,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Module 101. Getting to Know COmanage
 
-[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/FILE?raw=true)
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/FILE?raw=true)
 
 | File name | Description |
 | --- | --- |
@@ -71,7 +75,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Module 201. Installing COmanage Using Docker Images
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/FILE?raw=true)
+URL PATTERN.png
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/201-install-comanage/FILE?raw=true)
 
 | File name | Description |
 | --- | --- |
@@ -83,7 +88,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Module 310. Modeling People in COmanage
 
-[URL PATTERN](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/FILE?raw=true)
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/310-modeling-people/FILE?raw=true)
 
 | File name | Description |
 | --- | --- |
@@ -96,7 +102,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Module 320. Modeling Organizations in COmanage
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/FILE?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/320-modeling-orgs/FILE?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -123,7 +130,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Module 330. Identifiers and Authenticators
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/330-id-auth/FILE?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -131,7 +139,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### Module 340. Enrollment Workflows
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/340-enrollment/FILE?raw=true) | |
+URL PATTERN.png
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/340-enrollment/FILE?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -142,7 +151,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### 00 - Getting Started
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/FILE.png?raw=true) | |
+URL PATTERN.png
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/00-getting-started/FILE.png?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -154,7 +164,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### 01 - People
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
+URL PATTERN.png
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/01-people/FILE?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -178,7 +189,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### 02 - Organizations
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/FILE?raw=true) | |
+URL PATTERN.png
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/FILE?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -193,7 +205,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### 04 - IDs & Authenticators
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/FILE.png?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/04-id-auth/FILE.png?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -210,7 +223,8 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 
 ### 05 - enrollments
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/FILE.png?raw=true) | |
 
 | File name | Description |
 | --- | --- |
@@ -230,9 +244,10 @@ _NOTE: the files display better if they are embedded within Canvas - they will n
 | [ApproveOrDeny.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/05-enrollments/ApproveOrDeny.png?raw=true) | |
 ApproveOrDeny
 
-### 08 - jobs
+### 06 - provisioning
 
-| [FILE.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/FILE.png?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/FILE.png?raw=true
 
 | File name | Description |
 | --- | --- |
@@ -243,7 +258,8 @@ ApproveOrDeny
 
 ### 08 - jobs
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/FILE.png?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/08-jobs/FILE.png?raw=true
 
 | File name | Description |
 | --- | --- |
@@ -257,7 +273,8 @@ ApproveOrDeny
 
 ### 09 - email templates
 
-[URL PATTERN.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true) | |
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/FILE.png?raw=true
 
 | File name | Description |
 | --- | --- |
