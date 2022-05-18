@@ -1,5 +1,13 @@
 # InCommon-Training/comanage-files
-Public repository containing files, screenshots and other materials that are referenced in the COmanage Training Workshops
+Public repository containing files, screenshots and other materials that are referenced in the COmanage Training Workshops. In Canvas, these images should be entered into the HTML file to follow the pattern of this example:
+
+``` HTML
+<img 
+  src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true" 
+  width="512" 
+  height="512"
+  alt="Screenshot - List of Groups on Brian Wolford's CO Person Record." />
+```
 
 
 # Top Level
