@@ -1,8 +1,8 @@
 # Match Attributes
 
-Images included in this collection.
-
 Used on the [related wiki page](https://spaces.at.internet2.edu/display/COmanage/Configuring+Matching+Attributes) and the [Match Attributes module](https://internet2.instructure.com/courses/96/pages/c-match-attributes) of training in Canvas.
+
+Images included in this collection:
 
 | File name | Description |
 | --- | --- |

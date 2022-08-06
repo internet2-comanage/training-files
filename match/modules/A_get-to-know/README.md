@@ -1,8 +1,8 @@
 # Getting to Know Match
 
-Images included in this collection.
-
 Used on the [related wiki page](https://spaces.at.internet2.edu/display/COmanage/Match+Structure+and+Configuration) and the [About Match module](https://internet2.instructure.com/courses/96/pages/a-getting-to-know-comanage-match) of training in Canvas.
+
+Images included in this collection:
 
 | File name | Description |
 | --- | --- |
