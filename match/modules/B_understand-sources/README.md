@@ -8,4 +8,3 @@ Images included in this collection:
 | --- | --- |
 | [Edit_system_of_record.png](https://github.internet2.edu/raw/InCommon-Training/comanage-files/master/match/modules/B_understand-sources/Edit_system_of_record.png?raw=true) | Screenshot of the form used to edit a System of Record for a Matchgrid. <img src="https://github.internet2.edu/raw/InCommon-Training/comanage-files/master/match/modules/B_understand-sources/Edit_system_of_record.png?raw=true" width=100% alt="Screenshot of the form used to edit a System of Record for a Matchgrid." /> |
 | [Systems_of_Record.png](https://github.internet2.edu/raw/InCommon-Training/comanage-files/master/match/modules/B_understand-sources/Systems_of_Record.png?raw=true) | Screenshot of the Systems of Record list. <img src="https://github.internet2.edu/raw/InCommon-Training/comanage-files/master/match/modules/B_understand-sources/Systems_of_Record.png?raw=true" width=100% alt="Screenshot of the Systems of Record list." /> |
-
