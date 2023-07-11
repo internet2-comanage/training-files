@@ -77,9 +77,9 @@ URL PATTERN
 
 | File name | Description |
 | --- | --- |
-| [ModelingOrgs.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingOrgs.png?raw=true) |  |
-| [ModelingPeople.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPeople.png?raw=true) |  |
-| [ModelingPersonOrgRelationships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPersonOrgRelationships.png?raw=true)  |
+| [ModelingOrgs.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingOrgs.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/FILE?raw=true" alt="Modeling Organzations in COmanage: Table showing columns of organization objects in COmanage (CO, COU, CO Group, and CO Department) and table rows describing what each belongs to, has many of, is heirarchical, and what attributes are supported. (This chart is for illustrative purposes only. Its contents will be reviewed in a later lesson.)" /> |
+| [ModelingPeople.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPeople.png?raw=true) |  <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPeople.png?raw=true" alt="Modeling People in COmanage" />|
+| [ModelingPersonOrgRelationships.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPersonOrgRelationships.png?raw=true)  | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/101-getting-to-know/ModelingPersonOrgRelationships.png?raw=true" alt="The COmanage Object Model: Diagram showing the relationship between External Sources and COmanage. (this image is for illustrative purposes only. Its contents will be reviewed in a later lesson.)" /> |
 
 ### Module 201. Installing COmanage Using Docker Images
 
