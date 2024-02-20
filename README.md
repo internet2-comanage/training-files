@@ -350,4 +350,4 @@ URL PATTERN
 
 | File name | Description |
 | --- | --- |
-| [Email-ExpirationPolicy.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/Mailinator.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/Mailinator.png?raw=true" /> |
+| [Mailinator.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/Mailinator.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/Mailinator.png?raw=true" /> |
