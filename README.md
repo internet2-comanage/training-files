@@ -342,3 +342,12 @@ URL PATTERN
 | [Email-InviteCollaborator.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteCollaborator.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteCollaborator.png?raw=true" /> |
 | [Email-InviteSpouse.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteSpouse.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-InviteSpouse.png?raw=true" /> |
 | [Email-WifiSelfSignup.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-WifiSelfSignup.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/09-email-template/Email-WifiSelfSignup.png?raw=true" /> |
+
+### reference
+
+URL PATTERN
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/FILE.png?raw=true
+
+| File name | Description |
+| --- | --- |
+| [Email-ExpirationPolicy.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/Mailinator.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/reference/Mailinator.png?raw=true" /> |
