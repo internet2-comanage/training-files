@@ -314,6 +314,7 @@ URL PATTERN
 | [SQLServerSetup.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/SQLServerSetup.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/SQLServerSetup.png?raw=true" /> |
 | [emptydatabase.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/emptydatabase.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/emptydatabase.png?raw=true" /> |
 | [newschemaemptytables.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/newschemaemptytables.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/newschemaemptytables.png?raw=true" /> |
+| [OauthServerConfig.png](https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/OauthServerConfig.png?raw=true) | <img src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/06-provisioning/OauthServerConfig.png?raw=true" /> |
 
 ### 07 - offboarding
 
