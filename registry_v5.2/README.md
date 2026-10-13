@@ -1,0 +1,102 @@
+# InCommon-Training/comanage-files/registry v5
+Public repository containing files, screenshots and other materials that are referenced in the COmanage Training Workshops and documentation for Registry v5. In Canvas, these images should be entered into the HTML file to follow the pattern of this example:
+
+``` HTML
+<img 
+  src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true" 
+  width="512" 
+  height="512"
+  alt="Screenshot - List of Groups on Brian Wolford's CO Person Record." />
+```
+
+
+# Top Level
+URL PATTERN:
+> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry_v5.2/[FOLDER]/FILE?raw=true
+
+## FOLDER: `configuration`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
+| `All_Features_Configuration_Menu.png`                  | ![Image of All Features Configuration Menu](configuration/All_Features_Configuration_Menu.png)                       |
+| `Authenticators-New.png` | ![Image of Authenticators New](configuration/Authenticators-New.png) |
+| `Configuration_Menu.png` | ![Image of Configuration Menu](configuration/Configuration_Menu.png) |
+| `Platform_Configuration_Menu.png` | ![Image of Platform Configuration Menu](configuration/Platform_Configuration_Menu.png) |
+| `platform_home.png` | ![Image of Platform Home](configuration/platform_home.png) |
+| `Platform_Plugin_Configuration.png` | ![Image of Platform Plugin Configuration](configuration/Platform_Plugin_Configuration.png) |
+| `Types-Edit.png` | ![Image of Types Edit](configuration/Types-Edit.png) |
+| `Types-New.png` | ![Image of Types New](configuration/Types-New.png) |
+| `Types.png` | ![Image of Types](configuration/Types.png) |
+
+## FOLDER: `connections`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
+| `Add_New_PipelineEDIT1.png` | ![Image of Add New Pipeline EDIT 1](connections/Add_New_PipelineEDIT1.png) |
+| `Add_New_PipelineEDIT2.png` | ![Image of Add New Pipeline EDIT 2](connections/Add_New_PipelineEDIT2.png) |
+| `Add_New_PipelineNEW.png` | ![Image of Add New Pipeline NEW](connections/Add_New_PipelineNEW.png) |
+| `Connections_Menu.png` | ![Image of Connections Menu](connections/Connections_Menu.png) |
+| `Pipelines_Saved.png` | ![Image of Pipelines Saved](connections/Pipelines_Saved.png) |
+
+## FOLDER: `enrollment`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
+| `Enrollment-New.png` | ![Image of Enrollment New](enrollment/Enrollment-New.png) |
+
+## FOLDER: `operations`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
+| `Operations_Menu.png` | ![Image of Operations Menu](operations/Operations_Menu.png) |
+
+## FOLDER: `orgStructure`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
+| `Add_New_Group_Member.png` | ![Image of Add New Group Member](orgStructure/Add_New_Group_Member.png) |
+| `Add_New_Group_Nesting.png` | ![Image of Add New Group Nesting](orgStructure/Add_New_Group_Nesting.png) |
+| `Add_New_Person_Role.png` | ![Image of Add New Person Role](orgStructure/Add_New_Person_Role.png) |
+| `Add_New_Person_RoleEDIT.png` | ![Image of Add New Person Role EDIT](orgStructure/Add_New_Person_RoleEDIT.png) |
+| `Available_Collaborations.png` | ![Image of Available Collaborations](orgStructure/Available_Collaborations.png) |
+| `CO_COU_Retirees_admins_Group_Members_Search.png` | ![Image of CO COU Retirees Admins Group Members Search](orgStructure/CO_COU_Retirees_admins_Group_Members_Search.png) |
+| `COUs-Edit.png` | ![Image of COUs Edit](orgStructure/COUs-Edit.png) |
+| `COUs-New.png` | ![Image of COUs New](orgStructure/COUs-New.png) |
+| `COUs.png` | ![Image of COUs](orgStructure/COUs.png) |
+| `COUs_Saved.png` | ![Image of COUs Saved](orgStructure/COUs_Saved.png) |
+| `Edit_Lamar_Martin_Membership.png` | ![Image of Edit Lamar Martin Membership](orgStructure/Edit_Lamar_Martin_Membership.png) |
+| `Group_Members_Nesting.png` | ![Image of Group Members Nesting](orgStructure/Group_Members_Nesting.png) |
+| `Group_Nestings.png` | ![Image of Group Nestings](orgStructure/Group_Nestings.png) |
+| `Groups-Edit.png` | ![Image of Groups Edit](orgStructure/Groups-Edit.png) |
+| `Groups-edit_membership.png` | ![Image of Groups Edit Membership](orgStructure/Groups-edit_membership.png) |
+| `Groups-New.png` | ![Image of Groups New](orgStructure/Groups-New.png) |
+| `Groups.png` | ![Image of Groups](orgStructure/Groups.png) |
+| `Groups_Group_Type_Standard.png` | ![Image of Groups Group Type Standard](orgStructure/Groups_Group_Type_Standard.png) |
+| `Lamar_Martin_Group_Memberships.png` | ![Image of Lamar Martin Group Memberships](orgStructure/Lamar_Martin_Group_Memberships.png) |
+| `MESS_Home.png` | ![Image of MESS Home](orgStructure/MESS_Home.png) |
+| `Ruth_Spence_Edit_Role_Associate_Professor_Expired.png` | ![Image of Ruth Spence Edit Role Associate Professor Expired](orgStructure/Ruth_Spence_Edit_Role_Associate_Professor_Expired.png) |
+| `Ruth_Spence_Group_Membership.png` | ![Image of Ruth Spence Group Membership](orgStructure/Ruth_Spence_Group_Membership.png) |
+| `Ruth_Spence_Group_Memberships_Expired.png` | ![Image of Ruth Spence Group Memberships Expired](orgStructure/Ruth_Spence_Group_Memberships_Expired.png) |
+| `Ruth_Spence_Group_Memberships_Retirees.png` | ![Image of Ruth Spence Group Memberships Retirees](orgStructure/Ruth_Spence_Group_Memberships_Retirees.png) |
+| `Ruth_Spence_Person_RolesEDIT.png` | ![Image of Ruth Spence Person Roles EDIT](orgStructure/Ruth_Spence_Person_RolesEDIT.png) |
+| `Ruth_Spence_Person_RolesNEW.png` | ![Image of Ruth Spence Person Roles NEW](orgStructure/Ruth_Spence_Person_RolesNEW.png) |
+| `Structure_Menu.png` | ![Image of Structure Menu](orgStructure/Structure_Menu.png) |
+
+## FOLDER: `people`
+
+| File name                                 | Description                                                                                      |
+|-------------------------------------------|--------------------------------------------------------------------------------------------------|
+| `Add_New_External_Identity_SourceNEW.png` | ![Image of Add New External Identity Source NEW](people/Add_New_External_Identity_SourceNEW.png) |
+| `API_User_Name.png`                       | ![Image of API User Name](people/API_User_Name.png)                                              |
+| `API_Users.png`                           | ![Image of API Users](people/API_Users.png)                                                      |
+| `Configuration_for_Redcurrant.png`        | ![Image of Configuration for Redcurrant](people/Configuration_for_Redcurrant.png)                |
+| `External_Identity_Sources.png`           | ![Image of External Identity Sources](people/External_Identity_Sources.png)                      |
+| `Generate_API_Key.png`                    | ![Image of Generate API Key](people/Generate_API_Key.png)                                        |
+| `Generate_API_Key2.png`                   | ![Image of Generate API Key 2](people/Generate_API_Key2.png)                                     |
+| `My_Population.png`                       | ![Image of My Population](people/My_Population.png)                                              |
+| `People_Menu.png`                         | ![Image of People Menu](people/People_Menu.png)                                                  |
+| `Person_Canvas-Ext_Identities.png`        | ![Image of Person Canvas Ext Identities](people/Person_Canvas-Ext_Identities.png)                |
+| `Person_Canvas-groups.png`                | ![Image of Person Canvas Groups](people/Person_Canvas-groups.png)                                |
+| `Person_Canvas-Properties.png`            | ![Image of Person Canvas Properties](people/Person_Canvas-Properties.png)                        |
+| `Person_Canvas-Roles.png`                 | ![Image of Person Canvas Roles](people/Person_Canvas-Roles.png)                                  |
+| `Saved_API_User.png`                      | ![Image of Saved API User](people/Saved_API_User.png)                                            |
