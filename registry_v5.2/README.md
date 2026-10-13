@@ -18,5 +18,5 @@ URL PATTERN:
 
 | File name         | Description                                                           |
 |-------------------|-----------------------------------------------------------------------|
-| `platform_home.png` | Home page when a platform administrator signs into COmanage Registry. |
+| `platform_home.png` | <img src="configuration/platformhome.png?raw=true" alt="Image of Platform Home" /> |
 
