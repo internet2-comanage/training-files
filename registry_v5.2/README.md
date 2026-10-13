@@ -20,3 +20,12 @@ URL PATTERN:
 |-------------------|------------------------------------------------------------|
 | `platform_home.png` | ![Image of Platform Home](configuration/platform_home.png) |
 
+## FOLDER: `connections`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
+
+## FOLDER: `enrollment`
+
+| File name         | Description                                                |
+|-------------------|------------------------------------------------------------|
