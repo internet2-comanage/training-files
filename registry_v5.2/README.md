@@ -16,7 +16,7 @@ URL PATTERN:
 
 ## FOLDER: `configuration`
 
-| File name         | Description                                                                         |
-|-------------------|-------------------------------------------------------------------------------------|
-| `platform_home.png` | <img src="/configuration/platformhome.png?raw=true" alt="Image of Platform Home" /> |
+| File name         | Description                                               |
+|-------------------|-----------------------------------------------------------|
+| `platform_home.png` | ![Image of Platform Home](configuration/platformhome.png) |
 
