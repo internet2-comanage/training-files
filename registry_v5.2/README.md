@@ -24,6 +24,7 @@ URL PATTERN:
 | `Platform_Configuration_Menu.png` | ![Image of Platform Configuration Menu](configuration/Platform_Configuration_Menu.png) |
 | `platform_home.png` | ![Image of Platform Home](configuration/platform_home.png) |
 | `Platform_Plugin_Configuration.png` | ![Image of Platform Plugin Configuration](configuration/Platform_Plugin_Configuration.png) |
+| `plugin_activate_FileConnector.png` | ![Image of Plugin Activate File Connector](configuration/plugin_activate_FileConnector.png) |
 | `Types-Edit.png` | ![Image of Types Edit](configuration/Types-Edit.png) |
 | `Types-New.png` | ![Image of Types New](configuration/Types-New.png) |
 | `Types.png` | ![Image of Types](configuration/Types.png) |
@@ -32,22 +33,34 @@ URL PATTERN:
 
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
+| `Add_New_Ext_Identity.png` | ![Image of Add New Ext Identity](connections/Add_New_Ext_Identity.png) |
 | `Add_New_PipelineEDIT1.png` | ![Image of Add New Pipeline EDIT 1](connections/Add_New_PipelineEDIT1.png) |
 | `Add_New_PipelineEDIT2.png` | ![Image of Add New Pipeline EDIT 2](connections/Add_New_PipelineEDIT2.png) |
 | `Add_New_PipelineNEW.png` | ![Image of Add New Pipeline NEW](connections/Add_New_PipelineNEW.png) |
 | `Connections_Menu.png` | ![Image of Connections Menu](connections/Connections_Menu.png) |
+| `External_Identity_Source_Search.png` | ![Image of External Identity Source Search](connections/External_Identity_Source_Search.png) |
+| `FileSource_configuration.png` | ![Image of File Source Configuration](connections/FileSource_configuration.png) |
+| `Pipeline_Add_a_Flange.png` | ![Image of Pipeline Add a Flange](connections/Pipeline_Add_a_Flange.png) |
+| `Pipeline_Flange_Configure_Plugin.png` | ![Image of Pipeline Flange Configure Plugin](connections/Pipeline_Flange_Configure_Plugin.png) |
+| `Pipeline_Flange_Status.png` | ![Image of Pipeline Flange Status](connections/Pipeline_Flange_Status.png) |
 | `Pipelines_Saved.png` | ![Image of Pipelines Saved](connections/Pipelines_Saved.png) |
+| `View_External_Identity_Source.png` | ![Image of View External Identity Source](connections/View_External_Identity_Source.png) |
 
 ## FOLDER: `enrollment`
 
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
+| `Configure_Enrollment_Flow.png` | ![Image of Configure Enrollment Flow](enrollment/Configure_Enrollment_Flow.png) |
 | `Enrollment-New.png` | ![Image of Enrollment New](enrollment/Enrollment-New.png) |
+| `Enrollment_Flow_Steps.png` | ![Image of Enrollment Flow Steps](enrollment/Enrollment_Flow_Steps.png) |
 
 ## FOLDER: `operations`
 
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
+| `job_history_records.png` | ![Image of Job History Records](operations/job_history_records.png) |
+| `Job_List.png` | ![Image of Job List](operations/Job_List.png) |
+| `job_view.png` | ![Image of Job View](operations/job_view.png) |
 | `Operations_Menu.png` | ![Image of Operations Menu](operations/Operations_Menu.png) |
 
 ## FOLDER: `orgStructure`
