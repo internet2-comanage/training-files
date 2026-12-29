@@ -1,9 +1,9 @@
-# InCommon-Training/comanage-files/registry v5
+# internet2-comanage/training-files/registry v5
 Public repository containing files, screenshots and other materials that are referenced in the COmanage Training Workshops and documentation for Registry v5. In Canvas, these images should be entered into the HTML file to follow the pattern of this example:
 
 ``` HTML
 <img 
-  src="https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true" 
+  src="https://github.com/internet2-comanage/training-files/raw/master/registry/original-class/workbook/02-organizations/groupListOnPersonCanvas.png?raw=true" 
   width="512" 
   height="512"
   alt="Screenshot - List of Groups on Brian Wolford's CO Person Record." />
@@ -12,7 +12,7 @@ Public repository containing files, screenshots and other materials that are ref
 
 # Top Level
 URL PATTERN:
-> https://github.internet2.edu/InCommon-Training/comanage-files/blob/master/registry_v5.2/[FOLDER]/FILE?raw=true
+> https://github.com/internet2-comanage/training-files/raw/master/registry_v5.2/[FOLDER]/FILE?raw=true
 
 ## FOLDER: `configuration`
 
