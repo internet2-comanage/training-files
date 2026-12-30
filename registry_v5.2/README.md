@@ -83,7 +83,7 @@ URL PATTERN:
 | `Groups-Edit.png` | ![Image of Groups Edit](orgStructure/Groups-Edit.png) |
 | `Groups-edit_membership.png` | ![Image of Groups Edit Membership](orgStructure/Groups-edit_membership.png) |
 | `Groups-New.png` | ![Image of Groups New](orgStructure/Groups-New.png) |
-| `Groups.png` | ![Image of Groups](orgStructure/Groups.png) |
+| `Groups.png` | ![The Groups list in Redcurrant University, with Access-wiki at the top, followed by special groups that Registry created, such as CO:admins and CO:COU:Alumni:members:active](orgStructure/Groups.png) |
 | `Groups_Group_Type_Standard.png` | ![Image of Groups Group Type Standard](orgStructure/Groups_Group_Type_Standard.png) |
 | `Lamar_Martin_Group_Memberships.png` | ![Image of Lamar Martin Group Memberships](orgStructure/Lamar_Martin_Group_Memberships.png) |
 | `MESS_Home.png` | ![Image of MESS Home](orgStructure/MESS_Home.png) |
