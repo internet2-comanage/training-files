@@ -68,15 +68,15 @@ URL PATTERN:
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
 | `Add_New_Group_Member.png` | ![Image of Add New Group Member](orgStructure/Add_New_Group_Member.png) |
-| `Add_New_Group_Nesting.png` | ![Image of Add New Group Nesting](orgStructure/Add_New_Group_Nesting.png) |
-| `Add_New_Person_Role.png` | ![Image of Add New Person Role](orgStructure/Add_New_Person_Role.png) |
+| `Add_New_Group_Nesting.png` | ![The Add a New Group Nesting dialog on CO:COU:Retirees:members:active, with Target Group Access-wiki and Negate Nesting and Queue Job unticked](orgStructure/Add_New_Group_Nesting.png) |
+| `Add_New_Person_Role.png` | ![The Add a New Person Role form for Ruth Spence](orgStructure/Add_New_Person_Role.png) |
 | `Add_New_Person_RoleEDIT.png` | ![Image of Add New Person Role EDIT](orgStructure/Add_New_Person_RoleEDIT.png) |
 | `Available_Collaborations.png` | ![Image of Available Collaborations](orgStructure/Available_Collaborations.png) |
 | `CO_COU_Retirees_admins_Group_Members_Search.png` | ![Image of CO COU Retirees Admins Group Members Search](orgStructure/CO_COU_Retirees_admins_Group_Members_Search.png) |
 | `COUs-Edit.png` | ![Image of COUs Edit](orgStructure/COUs-Edit.png) |
 | `COUs-New.png` | ![Image of COUs New](orgStructure/COUs-New.png) |
 | `COUs.png` | ![Image of COUs](orgStructure/COUs.png) |
-| `COUs_Saved.png` | ![Image of COUs Saved](orgStructure/COUs_Saved.png) |
+| `COUs_Saved.png` | ![The COUs list in Redcurrant University: Alumni, Faculty/Staff, Retirees and Students, each with its description](orgStructure/COUs_Saved.png) |
 | `Edit_Lamar_Martin_Membership.png` | ![Image of Edit Lamar Martin Membership](orgStructure/Edit_Lamar_Martin_Membership.png) |
 | `Group_Members_Nesting.png` | ![Image of Group Members Nesting](orgStructure/Group_Members_Nesting.png) |
 | `Group_Nestings.png` | ![Image of Group Nestings](orgStructure/Group_Nestings.png) |
@@ -89,8 +89,8 @@ URL PATTERN:
 | `MESS_Home.png` | ![Image of MESS Home](orgStructure/MESS_Home.png) |
 | `Ruth_Spence_Edit_Role_Associate_Professor_Expired.png` | ![Image of Ruth Spence Edit Role Associate Professor Expired](orgStructure/Ruth_Spence_Edit_Role_Associate_Professor_Expired.png) |
 | `Ruth_Spence_Group_Membership.png` | ![Image of Ruth Spence Group Membership](orgStructure/Ruth_Spence_Group_Membership.png) |
-| `Ruth_Spence_Group_Memberships_Expired.png` | ![Image of Ruth Spence Group Memberships Expired](orgStructure/Ruth_Spence_Group_Memberships_Expired.png) |
-| `Ruth_Spence_Group_Memberships_Retirees.png` | ![Image of Ruth Spence Group Memberships Retirees](orgStructure/Ruth_Spence_Group_Memberships_Retirees.png) |
+| `Ruth_Spence_Group_Memberships_Expired.png` | ![Ruth Spence's Groups tab with her status shown as Expired: she is in CO:members:all and CO:COU:Faculty/Staff:members:all only](orgStructure/Ruth_Spence_Group_Memberships_Expired.png) |
+| `Ruth_Spence_Group_Memberships_Retirees.png` | ![Ruth Spence's Groups tab after the Retirees role: CO members groups, Faculty/Staff members:all, both Retirees members groups, and Access-wiki with a not-editable icon](orgStructure/Ruth_Spence_Group_Memberships_Retirees.png) |
 | `Ruth_Spence_Person_RolesEDIT.png` | ![Image of Ruth Spence Person Roles EDIT](orgStructure/Ruth_Spence_Person_RolesEDIT.png) |
 | `Ruth_Spence_Person_RolesNEW.png` | ![Image of Ruth Spence Person Roles NEW](orgStructure/Ruth_Spence_Person_RolesNEW.png) |
 | `Structure_Menu.png` | ![Image of Structure Menu](orgStructure/Structure_Menu.png) |
