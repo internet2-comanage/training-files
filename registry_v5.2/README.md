@@ -18,9 +18,12 @@ URL PATTERN:
 
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
+| `Add_New_Identifier_Assignment.png` | ![The Properties tab of the RU Number identifier assignment: Status is Active, Plugin is CoreAssigner.FormatAssigners, Context is Person, Identifier Type is RU Number, and Login is not ticked](configuration/Add_New_Identifier_Assignment.png) |
+| `Add_New_Type.png` | ![The RU Number type in Redcurrant University: Attribute is Identifiers.type, Display Name is RU Number, Database Value is runumber, and Status is Active](configuration/Add_New_Type.png) |
 | `All_Features_Configuration_Menu.png`                  | ![Image of All Features Configuration Menu](configuration/All_Features_Configuration_Menu.png)                       |
 | `Authenticators-New.png` | ![Image of Authenticators New](configuration/Authenticators-New.png) |
 | `Configuration_Menu.png` | ![Image of Configuration Menu](configuration/Configuration_Menu.png) |
+| `Format_Assigner_Username.png` | ![The Configure Plugin tab of the Username identifier assignment: Format is (g).(f)[1:.(#)], Collision Mode is Sequential, Permitted Characters is AlphaNumeric and Dot, Dash, Underscore, and Minimum Length and Minimum Collision Value are blank](configuration/Format_Assigner_Username.png) |
 | `Platform_Configuration_Menu.png` | ![Image of Platform Configuration Menu](configuration/Platform_Configuration_Menu.png) |
 | `platform_home.png` | ![Image of Platform Home](configuration/platform_home.png) |
 | `Platform_Plugin_Configuration.png` | ![Image of Platform Plugin Configuration](configuration/Platform_Plugin_Configuration.png) |
@@ -102,10 +105,12 @@ URL PATTERN:
 | `Add_New_External_Identity_SourceNEW.png` | ![Image of Add New External Identity Source NEW](people/Add_New_External_Identity_SourceNEW.png) |
 | `API_User_Name.png`                       | ![Image of API User Name](people/API_User_Name.png)                                              |
 | `API_Users.png`                           | ![Image of API Users](people/API_Users.png)                                                      |
+| `Assign_Identifiers.png` | ![The gear menu open on Rachel Payne's person record, on the Properties tab beside Edit Rachel Payne, with an arrow pointing to Assign Identifiers](people/Assign_Identifiers.png) |
 | `Configuration_for_Redcurrant.png`        | ![Image of Configuration for Redcurrant](people/Configuration_for_Redcurrant.png)                |
 | `External_Identity_Sources.png`           | ![Image of External Identity Sources](people/External_Identity_Sources.png)                      |
 | `Generate_API_Key.png`                    | ![Image of Generate API Key](people/Generate_API_Key.png)                                        |
 | `Generate_API_Key2.png`                   | ![Image of Generate API Key 2](people/Generate_API_Key2.png)                                     |
+| `Identifiers_Rachel_Payne.png` | ![The Properties tab of Rachel Payne's person record. The Identifiers card lists rachel.payne (UID, Login) and a Source Key from the HR file, then RU0001 (RU ID), 0001 (RU Number), and rachel.payne (Network, Login)](people/Identifiers_Rachel_Payne.png) |
 | `My_Population.png`                       | ![Image of My Population](people/My_Population.png)                                              |
 | `People_Menu.png`                         | ![Image of People Menu](people/People_Menu.png)                                                  |
 | `Person_Canvas-Ext_Identities.png`        | ![Image of Person Canvas Ext Identities](people/Person_Canvas-Ext_Identities.png)                |
