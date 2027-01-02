@@ -19,6 +19,7 @@ URL PATTERN:
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
 | `Add_New_Identifier_Assignment.png` | ![The Properties tab of the RU Number identifier assignment: Status is Active, Plugin is CoreAssigner.FormatAssigners, Context is Person, Identifier Type is RU Number, and Login is not ticked](configuration/Add_New_Identifier_Assignment.png) |
+| `Add_New_Message_Template.png` | ![The Redcurrant Welcome message template: Status is Active, Context is Enrollment Finalization, Message Format is Plain Text, and Message Subject is Welcome to (@CO_NAME)](configuration/Add_New_Message_Template.png) |
 | `Add_New_Type.png` | ![The RU Number type in Redcurrant University: Attribute is Identifiers.type, Display Name is RU Number, Database Value is runumber, and Status is Active](configuration/Add_New_Type.png) |
 | `All_Features_Configuration_Menu.png`                  | ![Image of All Features Configuration Menu](configuration/All_Features_Configuration_Menu.png)                       |
 | `Authenticators-New.png` | ![Image of Authenticators New](configuration/Authenticators-New.png) |
@@ -53,9 +54,11 @@ URL PATTERN:
 
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
-| `Configure_Enrollment_Flow.png` | ![Image of Configure Enrollment Flow](enrollment/Configure_Enrollment_Flow.png) |
+| `Accept_Invitation.png` | ![The page an invitee sees in Redcurrant University: the heading Invite a Member, then Accept invitation, the welcome message, and a choice to Accept or Decline](enrollment/Accept_Invitation.png) |
+| `Approve_enrollment.png` | ![The top of the page an approver sees: the heading Invite a Member, then Approve new member, a status of Pending Approval, and the petition's information, with Ruth Spence as the petitioner](enrollment/Approve_enrollment.png) |
+| `Configure_Enrollment_Flow.png` | ![The Properties tab of the Invite a Member enrollment flow: Name, Description, Status Active, Petitioner Authorization CO Administrator, Collect Enrollee Email ticked, with the START button at the upper right](enrollment/Configure_Enrollment_Flow.png) |
 | `Enrollment-New.png` | ![Image of Enrollment New](enrollment/Enrollment-New.png) |
-| `Enrollment_Flow_Steps.png` | ![Image of Enrollment Flow Steps](enrollment/Enrollment_Flow_Steps.png) |
+| `Enrollment_Flow_Steps.png` | ![The Enrollment Flow Steps tab of Invite a Member: Enter invitee details (Petitioner), Accept invitation (Enrollee), Tell us about yourself (Enrollee) and Approve new member (Approver), with their plugins](enrollment/Enrollment_Flow_Steps.png) |
 
 ## FOLDER: `operations`
 
@@ -70,6 +73,7 @@ URL PATTERN:
 
 | File name         | Description                                                |
 |-------------------|------------------------------------------------------------|
+| `Add_CO_Admin.png` | ![The Group Members tab of CO:admins. Spence is typed in the Add member box, and Ruth Spence appears in the list below it with her email address and identifiers](orgStructure/Add_CO_Admin.png) |
 | `Add_New_Group_Member.png` | ![Image of Add New Group Member](orgStructure/Add_New_Group_Member.png) |
 | `Add_New_Group_Nesting.png` | ![The Add a New Group Nesting dialog on CO:COU:Retirees:members:active, with Target Group Access-wiki and Negate Nesting and Queue Job unticked](orgStructure/Add_New_Group_Nesting.png) |
 | `Add_New_Person_Role.png` | ![The Add a New Person Role form for Ruth Spence](orgStructure/Add_New_Person_Role.png) |
@@ -106,12 +110,18 @@ URL PATTERN:
 | `API_User_Name.png`                       | ![Image of API User Name](people/API_User_Name.png)                                              |
 | `API_Users.png`                           | ![Image of API Users](people/API_Users.png)                                                      |
 | `Assign_Identifiers.png` | ![The gear menu open on Rachel Payne's person record, on the Properties tab beside Edit Rachel Payne, with an arrow pointing to Assign Identifiers](people/Assign_Identifiers.png) |
+| `Attribute_email_force_verify.png` | ![Ruth Spence's email address after it's saved, with Verified set to No, and Force Verify at the upper right, beside Delete](people/Attribute_email_force_verify.png) |
 | `Configuration_for_Redcurrant.png`        | ![Image of Configuration for Redcurrant](people/Configuration_for_Redcurrant.png)                |
+| `Enroll_define_enroll_attributes.png` | ![The Enrollment Attributes tab with one attribute, What are your preferred pronouns?, which is required, and an Add Attribute link at the upper right](people/Enroll_define_enroll_attributes.png) |
+| `Enroll_set_attributes.png` | ![The Enrollment Flow Step dialog with three tabs: Properties, Configure Plugin and Enrollment Attributes. Configure Plugin is open, with an Enrollment Attributes link at the upper right](people/Enroll_set_attributes.png) |
 | `External_Identity_Sources.png`           | ![Image of External Identity Sources](people/External_Identity_Sources.png)                      |
 | `Generate_API_Key.png`                    | ![Image of Generate API Key](people/Generate_API_Key.png)                                        |
 | `Generate_API_Key2.png`                   | ![Image of Generate API Key 2](people/Generate_API_Key2.png)                                     |
 | `Identifiers_Rachel_Payne.png` | ![The Properties tab of Rachel Payne's person record. The Identifiers card lists rachel.payne (UID, Login) and a Source Key from the HR file, then RU0001 (RU ID), 0001 (RU Number), and rachel.payne (Network, Login)](people/Identifiers_Rachel_Payne.png) |
 | `My_Population.png`                       | ![Image of My Population](people/My_Population.png)                                              |
+| `New_enrollee_groups.png` | ![The Groups tab of Jordan Invitee's person record, listing CO:members:active, CO:members:all, CO:COU:Faculty/Staff:members:active and CO:COU:Faculty/Staff:members:all](people/New_enrollee_groups.png) |
+| `New_enrollee_person_roles.png` | ![The Person Roles tab of Jordan Invitee's person record, with one role: Faculty/Staff, with an affiliation of Member and a status of Active](people/New_enrollee_person_roles.png) |
+| `New_enrollee_properties.png` | ![The Properties tab of Jordan Invitee's person record: a name, an unverified email address, an RU ID, an RU Number, a Network identifier flagged for login, and pronouns](people/New_enrollee_properties.png) |
 | `People_Menu.png`                         | ![Image of People Menu](people/People_Menu.png)                                                  |
 | `Person_Canvas-Ext_Identities.png`        | ![Image of Person Canvas Ext Identities](people/Person_Canvas-Ext_Identities.png)                |
 | `Person_Canvas-groups.png`                | ![Image of Person Canvas Groups](people/Person_Canvas-groups.png)                                |
